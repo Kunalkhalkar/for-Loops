@@ -9,21 +9,29 @@ public class SubArr
 	public static void main(String x[])
 	{
 		int a[] = new int[5];
-		int k = 3;
+		int k = 3, sum =0, max =Integer.MIN_VALUE;
+		
 		Scanner sc = new Scanner(System.in);
-		Systeem.out.println("Enter the arrray element");
+		System.out.println("Enter the array element");
 		
 		for(int i=0; i<a.length; i++)
 		{
 			a[i] = sc.nextInt();
 		}
 		
-		for(i =0; i<a.length; i++)
+		for(int i =0; i<=(a.length-k); i++)
 		{
-			for(j = k; j<a.length; j++)
+			sum = 0;
+			
+			for(int j = i; j<i+k; j++)
 			{
-				
+				sum += a[j];
 			}
+			
+			if(sum> max)
+					max = sum;			
 		}
+		System.out.println(max);
+		
 	}
 }
