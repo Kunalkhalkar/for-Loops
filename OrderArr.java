@@ -11,7 +11,7 @@ public class OrderArr
 		Scanner sc = new Scanner(System.in);	
 		int b[] = new int[a.length];
 		
-		Arrays.sort(a);
+		//Arrays.sort(a);
 		
 		for(int i=0, j=0; i<a.length; i++)
 		{

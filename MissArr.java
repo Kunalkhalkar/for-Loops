@@ -17,11 +17,13 @@ public class MissArr{
 		
 		for(int i= 0; i<a.length; i++)
 		{
-			if (a[i]>max){
+			if (a[i]>max)
+			{
 				max = a[i];
 			}
 			
-			if (a[i] < min){
+			if (a[i] < min)
+			{
 				min = a[i];
 			}
 			
@@ -30,16 +32,7 @@ public class MissArr{
 		int digit = min;
 		for(int i = 0; i<=a.length; i++)
 		{
-			if(a[i] == digit)
-			{
-				digit++;
-				i--;
-			}
-			else
-			{
-				System.out.println(digit);
-				digit++;
-			}
+		
 		}
 		
 }

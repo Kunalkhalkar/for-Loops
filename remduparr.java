@@ -1,5 +1,8 @@
 /*
-Q18. Write a java program to remove duplicates values of array.*/
+Q18. Write a java program to remove duplicates values of array.
+[10, 20, 10, 40, 40]
+
+*/
 import java.util.*;
 public class remduparr{
 	public static void main(String x[])

@@ -26,5 +26,10 @@ public class Triplets
 			System.out.println(a[i]);
 		}
 		
+		for(int i = 0; i<a.length; i++)
+		{
+			
+		}
+		
 	}
 }

@@ -13,7 +13,7 @@ public class MissingArr
 	{
 		Scanner sc = new Scanner(System.in);
 		boolean flag = true;
-		int a[] = {1, 4, 2, 3, 6};//new int[5];
+		int a[] = new int[5];
 		System.out.println("Enter The Array Element");
 		
 		for(int i=0; i>a.length; i++)
@@ -38,7 +38,7 @@ public class MissingArr
 				}
 				if(flag)
 				{
-					System.out.println((i+1));
+					System.out.println((++i+1));
 				}
 				
 			//}	
