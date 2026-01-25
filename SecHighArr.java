@@ -19,7 +19,7 @@ public class SecHighArr
 		}
 		
 		int max=a[0],SecMax = Integer.MIN_VALUE;
-		for(int i = 0; i<a.length; i++)
+		for(int i:a)
 		{
 			if (a[i] > max)
 			{
@@ -30,8 +30,7 @@ public class SecHighArr
 		   { 
 			SecMax=a[i];
 		   }
-		   else{
-		   }
+		   
 
 			
 		}
